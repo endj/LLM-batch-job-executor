@@ -1,5 +1,7 @@
 # Batch LLM Jobs
 
+Durably runs prompts with retries and schema validation for large batch jobs
+
 ## Dependencies
 
 Uses Python3.9 and jsonschema
