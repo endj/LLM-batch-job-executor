@@ -1,0 +1,5 @@
+.idea/
+backend/venv
+backend/work_queue.db
+work_queue.db
+*.iml

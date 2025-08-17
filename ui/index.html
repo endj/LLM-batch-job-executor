@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Queue Viewer</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        h1 { color: #333; }
+        pre { border: 1px solid black }
+        .task { border: 1px solid #ccc; padding: 10px; margin-bottom: 15px; border-radius: 5px; }
+        .task h2 { margin: 0 0 5px 0; }
+        .attempt { margin-left: 20px; padding: 5px; border-left: 2px solid #666; margin-bottom: 5px; }
+        .status-success { color: green; }
+        .status-failed { color: red; }
+        .status-pending { color: orange; }
+    </style>
+</head>
+<body>
+<h1>Task Queue</h1>
+<div id="tasks">Loading tasks...</div>
+<script src="code.js" defer></script>
+</body>
+</html>
