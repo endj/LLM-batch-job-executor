@@ -160,7 +160,7 @@ class TaskQueue:
             status = "FAILED" if retries >= max_attempts else "PENDING"
             self.cursor.execute(
                 "INSERT INTO task_attempts (task_id, output, reason, attempted_at, duration, status) VALUES (?, ?, ?, ?, ?, ?)",
-                (task_id, result.response, result.error or result.exception, attempt_time, duration_ms, "FAILED")
+                (task_id, result.response or "", result.error or result.exception, attempt_time, duration_ms, "FAILED")
             )
             self.cursor.execute(
                 "UPDATE task_queue SET retries = ?, status = ? WHERE id = ?",

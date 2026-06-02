@@ -22,8 +22,9 @@ def strip_thinking(raw_text: str) -> str:
 
 def generate_data(schema: dict, request: LLMRequest) -> Union[DataSuccess, DataFailure]:
     result = send_prompt(LLMRequest(
-        request.prompt,
-        request.request_id,
+        prompt=request.prompt,
+        request_id=request.request_id,
+        model=request.model,
     ))
 
     if isinstance(result, LLMError):

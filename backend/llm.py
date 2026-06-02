@@ -46,8 +46,9 @@ def send_prompt(request: LLMRequest, timeout=240) -> Union[LLMError, GenerateRes
         print("Got response \n", json.dumps(result, indent=4))
         return GenerateResponse(**result)
     except Exception as e:
-        print(response.status_code)
-        print(response.headers)
-        print(response.text)
+        if response is not None:
+            print(response.status_code)
+            print(response.headers)
+            print(response.text)
         return LLMError(e)
 

@@ -90,7 +90,7 @@ async function fetchTasks() {
                     const attemptDiv = document.createElement('div');
                     attemptDiv.className = 'attempt';
 
-                    const outputStr = JSON.stringify(JSON.parse(a.output), null, 4);
+                    const outputStr = a.output ? JSON.stringify(JSON.parse(a.output), null, 4) : 'N/A';
 
                     attemptDiv.innerHTML = `
                         <div>Status: <span class="status-${a.status.toLowerCase()}">${a.status}</span></div>
